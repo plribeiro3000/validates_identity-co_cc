@@ -33,13 +33,13 @@ RSpec.describe ValidatesIdentity::CoCc do
 
   context 'with an invalid value' do
     before do
-      user.identity = '123456'
+      user.identity = '1234'
       user.identity_type = 'CO_CC'
       user.valid?
     end
 
     it 'leaves the original value' do
-      expect(user.identity).to eq('123456')
+      expect(user.identity).to eq('1234')
     end
   end
 end
