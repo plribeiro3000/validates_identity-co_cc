@@ -3,6 +3,14 @@
 require 'spec_helper'
 
 RSpec.describe ValidatesIdentity::CoCc::Validator do
+  it 'accepts 12345' do
+    expect(described_class.new('12345')).to be_valid
+  end
+
+  it 'accepts 123456' do
+    expect(described_class.new('123456')).to be_valid
+  end
+
   it 'accepts 12345678' do
     expect(described_class.new('12345678')).to be_valid
   end
