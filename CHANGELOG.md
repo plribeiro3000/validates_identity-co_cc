@@ -1,3 +1,9 @@
+## [1.1.0] - 2026-04-17
+
+### Fixed
+
+- Allow numbers with 5 and 6 characters
+
 ## [1.0.2] - 2025-01-16
 
 ### Fixed
